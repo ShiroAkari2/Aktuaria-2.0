@@ -233,3 +233,33 @@ main tr:nth-child(even) td{background:var(--chip)}
 @media(max-width:640px){.duo{grid-template-columns:1fr}}
 .flow-node{background:var(--card);border-color:var(--line);border-left-color:var(--accent)}
 .flow-arrow{color:var(--accent)}
+
+/* ===== Pengantar Ekonomi Makro ===== */
+.mkhero{background:linear-gradient(135deg,var(--chip),var(--card));border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:12px;padding:16px 18px;margin:8px 0 14px}
+.mkhero p{margin:6px 0 10px}
+.mkh-k{font:700 13px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:600 13px/1.2 Inter,system-ui,sans-serif;background:var(--card);border:1px solid var(--line);color:var(--accent);padding:5px 10px;border-radius:99px}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 6px}
+.kpi{flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-align:center}
+.kpi b{display:block;font:800 22px/1.2 Inter,system-ui,sans-serif;color:var(--accent)}
+.kpi span{font:13px/1.35 Inter,system-ui,sans-serif;color:var(--muted)}
+.pdfbox{margin:34px 0 8px;border:2px solid var(--accent);border-radius:12px;padding:14px 16px;background:var(--chip);display:flex;flex-direction:column;gap:8px}
+.pdfbox .pdft{font:700 14px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.pdfbox a{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:var(--accent);font:600 15px/1.4 Inter,system-ui,sans-serif;text-decoration:none}
+.pdfbox a:before{content:"📄 "}
+.pdfbox a:hover{border-color:var(--accent);background:var(--bg)}
+.mkw{border:2px dashed var(--accent);border-radius:12px;padding:14px 16px;margin:16px 0;background:var(--card)}
+.mkw-t{font:700 16px/1.3 Inter,system-ui,sans-serif;color:var(--accent)}
+.mkw-t:before{content:"🧮 "}
+.mkw-h{font:14px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin:2px 0 10px}
+.mkw-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.mkw-in label{display:flex;flex-direction:column;font:600 13px/1.3 Inter,system-ui,sans-serif;color:var(--muted);gap:4px}
+.mkw-in input{font:600 16px Inter,system-ui,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
+.mkw-out{margin-top:12px}
+.mkw-r{font:15px/1.6 Inter,system-ui,sans-serif;padding:3px 0}
+.mkw-i{font:14px/1.5 Inter,system-ui,sans-serif;background:var(--chip);border-radius:8px;padding:8px 10px;margin-top:8px}
+.mkw-w{color:var(--red);font:600 14px Inter,system-ui,sans-serif}
+.mkw-bars{display:flex;align-items:flex-end;gap:6px;height:60px;margin-top:8px}
+.mkw-b{flex:1;background:var(--accent);opacity:.75;border-radius:3px 3px 0 0}
+.mkw table{font-size:14px}

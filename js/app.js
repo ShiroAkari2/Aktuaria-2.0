@@ -151,6 +151,7 @@ function showChapter(id){
  const el=document.getElementById('content');
  el.innerHTML='<p class="by">By ShiroAkari</p><a class="crs" href="#'+k+'">'+C[k].t+'</a><h1>'+ch.t+'</h1><div class="hint">Arahkan kursor ke kata bertitik-titik untuk melihat definisi dan rumusnya.</div>'+link(ch.h);
  document.title=ch.t+' · Catatan Aktuaria'; setHash(ch.id); remember(ch.id); scrollTo(0,0);
+ if(window.initWidgets) initWidgets(el);
  if(window.MathJax&&MathJax.typesetPromise) MathJax.typesetPromise([el]);
  /* Latihan soal (jika bab ini punya di data/latihan.js) */
  const L=(typeof P!=='undefined')&&P[ch.id]; if(!L) return;

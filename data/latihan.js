@@ -171,135 +171,77 @@ const P = {
    a:String.raw`⟦langkah|1|Penduga titik|\(\hat p_A=0{,}75,\ \hat p_B=120/180=0{,}6667,\ \hat p_A-\hat p_B=0{,}0833\)⟧⟦langkah|2|Standard error|\[SE=\sqrt{\frac{0{,}75(0{,}25)}{200}+\frac{0{,}6667(0{,}3333)}{180}}=0{,}0466\]⟧⟦langkah|3|Margin of error|\(MoE=1{,}645\times0{,}0466=0{,}0767\)⟧⟦langkah|4|Selang|\(0{,}0067<p_A-p_B<0{,}1600\)⟧⟦garis|0.0067|0.16|p_A−p_B⟧⟦kes|Selang seluruhnya positif, jadi \(p_A>p_B\): proporsi pengguna yang puas pada aplikasi A lebih besar.⟧`},
  ],
  "makro-1":[
-  {q:String.raw`Tentukan status masing-masing orang (bekerja, penganggur terbuka, atau bukan angkatan kerja): (a) Rina, mahasiswi yang tidak bekerja dan tidak mencari kerja; (b) Budi, lulusan SMA yang tiga bulan terakhir aktif melamar kerja; (c) Sari, ibu rumah tangga yang menjual daring 2 jam seminggu; (d) Andi, sudah diterima kerja dan mulai bulan depan; (e) Dewi, pengemudi ojek daring 20 jam seminggu yang ingin tambah jam.`,
-   a:String.raw`<p><b>Diketahui:</b> lima kasus. <b>Ditanyakan:</b> status tiap orang.</p>
-⟦langkah|1|Rina|Tidak bekerja dan tidak mencari kerja: <b>bukan angkatan kerja</b>.⟧⟦langkah|2|Budi|Tidak bekerja, mencari kerja, tersedia: <b>penganggur terbuka</b>.⟧⟦langkah|3|Sari|Kegiatan ekonomi minimal 1 jam seminggu: <b>bekerja</b> (walau jamnya sangat sedikit).⟧⟦langkah|4|Andi|Menurut BPS, yang sudah diterima kerja tetapi belum mulai dihitung <b>penganggur terbuka</b>.⟧⟦langkah|5|Dewi|<b>Bekerja</b>; karena kurang dari 35 jam dan mau menambah jam, ia juga <b>setengah penganggur</b> (tidak masuk TPT).⟧
-⟦int|Status ditentukan oleh kegiatan dan pencarian kerja, bukan sekadar punya atau tidak punya pekerjaan.⟧`},
-  {q:String.raw`Penduduk usia kerja 250 juta, angkatan kerja 160 juta, bekerja 152 juta. Hitung jumlah penganggur, TPT, dan TPAK.`,
-   a:String.raw`<p><b>Diketahui:</b> PUK \(=250\), AK \(=160\), bekerja \(=152\) (juta). <b>Ditanyakan:</b> penganggur, TPT, TPAK.</p>
-⟦langkah|1|Penganggur|\(160-152=8\) juta⟧⟦langkah|2|TPT|\(\dfrac{8}{160}\times100\%=5\%\)⟧⟦langkah|3|TPAK|\(\dfrac{160}{250}\times100\%=64\%\)⟧
-⟦int|Dari 100 orang di pasar kerja, 5 menganggur; 64% penduduk usia kerja aktif di pasar kerja, sisanya 36% bukan angkatan kerja.⟧`},
-  {q:String.raw`Pengangguran friksional 2,1%, struktural 3,0%, dan pengangguran aktual 7,0%. Hitung pengangguran alamiah dan siklis, lalu tafsirkan.`,
-   a:String.raw`<p><b>Diketahui:</b> \(u_{fr}=2{,}1\%\), \(u_{st}=3{,}0\%\), \(u=7{,}0\%\).</p>
-⟦langkah|1|Alamiah|\(u_n=2{,}1+3{,}0=5{,}1\%\)⟧⟦langkah|2|Siklis|\(u-u_n=7{,}0-5{,}1=1{,}9\) poin⟧
-⟦int|Ada 1,9 poin pengangguran akibat ekonomi di bawah kapasitas (resesi). Bila ekonomi pulih ke potensial, pengangguran cenderung kembali ke sekitar 5,1%.⟧`},
-  {q:String.raw`Koefisien Okun \(\beta=0{,}5\), pertumbuhan potensial \(g^*=4\%\), pengangguran tahun lalu 5,5%. Tahun ini ekonomi tumbuh 2%. (a) Berapa pengangguran tahun ini? (b) Berapa pertumbuhan agar pengangguran turun 0,5 poin?`,
-   a:String.raw`<p><b>Diketahui:</b> \(\beta=0{,}5\); \(g^*=4\); \(u_{t-1}=5{,}5\); \(g=2\).</p>
-⟦langkah|1|(a) Perubahan|\(\Delta u=-0{,}5(2-4)=+1{,}0\) poin⟧⟦langkah|2|(a) Level|\(u=5{,}5+1{,}0=6{,}5\%\)⟧⟦langkah|3|(b) Balik rumus|\(-0{,}5=-0{,}5(g-4)\Rightarrow g-4=1\Rightarrow g=5\%\)⟧
-⟦int|Tumbuh 2 poin di bawah potensial menaikkan pengangguran 1 poin. Untuk menurunkan 0,5 poin, ekonomi harus tumbuh 1 poin di atas potensialnya.⟧`},
-  {q:String.raw`Output aktual 475 triliun, potensial 500 triliun, \(c=0{,}4\), \(u_n=5{,}5\%\). Berapa pengangguran aktual?`,
-   a:String.raw`<p><b>Diketahui:</b> \(Y=475\), \(Y^*=500\), \(c=0{,}4\), \(u_n=5{,}5\).</p>
-⟦langkah|1|Gap|\(\dfrac{475-500}{500}=-5\%\)⟧⟦langkah|2|Okun|\(u-u_n=-0{,}4(-5)=+2\)⟧⟦langkah|3|Hasil|\(u=5{,}5+2=7{,}5\%\)⟧
-⟦int|Output 5% di bawah potensial menambah 2 poin pengangguran siklis.⟧`},
-  {q:String.raw`Pekerja tumbuh 1,5% saat PDB riil tumbuh 5%. Pertumbuhan angkatan kerja 1,2%. (a) Hitung elastisitas. (b) Bila elastisitas tetap, berapa pertumbuhan PDB minimal agar pengangguran tidak naik?`,
-   a:String.raw`<p><b>Diketahui:</b> \(\Delta L/L=1{,}5\%\), \(\Delta Y/Y=5\%\), \(g_{AK}=1{,}2\%\).</p>
-⟦langkah|1|(a)|\(\varepsilon=1{,}5/5=0{,}3\)⟧⟦langkah|2|(b) Syarat|\(g_L\ge1{,}2\%\Rightarrow g_Y=1{,}2/0{,}3=4\%\)⟧
-⟦int|Elastisitas 0,3 itu inelastis: tiap 1% pertumbuhan hanya menyerap 0,3% tambahan pekerja. Pertumbuhan minimal 4% hanya untuk menahan pengangguran agar tidak naik.⟧`},
+  {q:String.raw`Suatu daerah memiliki penduduk usia kerja 5,0 juta orang: bekerja 3,8 juta, mencari kerja 0,2 juta, sekolah 0,6 juta, dan mengurus rumah tangga 0,4 juta. Hitung angkatan kerja, [[mk_tpt|TPT]], dan TPAK (angkatan kerja ÷ penduduk usia kerja).`,
+   a:String.raw`⟦dik|Usia kerja \(=5{,}0\) juta; bekerja \(=3{,}8\); mencari kerja \(=0{,}2\); sekolah \(=0{,}6\); mengurus rumah tangga \(=0{,}4\).⟧⟦tanya|Angkatan kerja, TPT, TPAK.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Angkatan kerja|Hanya yang bekerja dan penganggur: \(3{,}8+0{,}2=4{,}0\) juta (sekolah dan mengurus rumah tangga bukan angkatan kerja)⟧⟦langkah|2|TPT|\(\dfrac{0{,}2}{4{,}0}\times100\%=5\%\)⟧⟦langkah|3|TPAK|\(\dfrac{4{,}0}{5{,}0}\times100\%=80\%\)⟧⟦int|Dari 100 orang angkatan kerja, 5 menganggur. Kelompok yang tidak mencari kerja tidak memengaruhi TPT, tetapi memengaruhi TPAK.⟧`},
+  {q:String.raw`Pertumbuhan ekonomi aktual 2%, pertumbuhan potensial 3,5%, koefisien Okun 0,5, pengangguran periode lalu 5,4%. Hitung perubahan dan tingkat pengangguran baru menurut [[mk_okun|Hukum Okun]].`,
+   a:String.raw`⟦dik|\(g=2\%\); \(g^*=3{,}5\%\); \(\beta=0{,}5\); \(U_{t-1}=5{,}4\%\).⟧⟦tanya|\(\Delta U\) dan \(U_t\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Selisih|\(g-g^*=2-3{,}5=-1{,}5\) poin⟧⟦langkah|2|ΔU|\(\Delta U=-0{,}5\times(-1{,}5)=+0{,}75\) poin⟧⟦langkah|3|Tingkat baru|\(U_t=5{,}4+0{,}75=6{,}15\%\)⟧⟦int|Ekonomi tumbuh lebih lambat daripada potensialnya, sehingga kapasitas menganggur dan pengangguran naik 0,75 poin menjadi 6,15%.⟧`},
+  {q:String.raw`Dengan aturan praktis Okun \(\%\Delta Y=3\%-2\Delta u\): (a) bila pengangguran naik 1,5 poin, berapa pertumbuhan output yang konsisten? (b) bila ekonomi tumbuh 5%, berapa perubahan pengangguran?`,
+   a:String.raw`⟦dik|Aturan \(\%\Delta Y=3\%-2\Delta u\).⟧⟦tanya|(a) \(\%\Delta Y\) bila \(\Delta u=+1{,}5\); (b) \(\Delta u\) bila \(\%\Delta Y=5\%\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Bagian (a)|\(\%\Delta Y=3-2(1{,}5)=0\%\)⟧⟦langkah|2|Bagian (b)|\(5=3-2\Delta u\) sehingga \(\Delta u=-1\) poin⟧⟦int|(a) Pengangguran naik 1,5 poin cocok dengan ekonomi yang stagnan (0%). (b) Pertumbuhan 5%, yaitu 2 poin di atas 3%, menurunkan pengangguran 1 poin (rasio 2 banding 1).⟧`},
+  {q:String.raw`Output aktual Rp9.600 triliun, output potensial Rp10.000 triliun, pengangguran alamiah \(U^*=5\%\), dan koefisien versi kesenjangan \(\beta=-0{,}4\) pada \(U-U^*=\beta(x)\) dengan \(x\) = kesenjangan output (%). Hitung [[mk_gap|kesenjangan output]] dan pengangguran aktual.`,
+   a:String.raw`⟦dik|\(Y=9.600\); \(Y^*=10.000\); \(U^*=5\%\); \(\beta=-0{,}4\).⟧⟦tanya|\(x\) dan \(U\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Kesenjangan output|\(x=\dfrac{9.600-10.000}{10.000}\times100\%=-4\%\)⟧⟦langkah|2|Kesenjangan pengangguran|\(U-U^*=-0{,}4\times(-4)=+1{,}6\) poin⟧⟦langkah|3|Pengangguran aktual|\(U=5\%+1{,}6\%=6{,}6\%\)⟧⟦int|Output 4% di bawah potensial menghasilkan pengangguran 1,6 poin di atas alamiah, yaitu pengangguran siklis sebesar 1,6 poin.⟧`},
+  {q:String.raw`Ekonomi tumbuh 5% sedangkan produktivitas tenaga kerja tumbuh 3,2%. Jumlah pekerja saat ini 140 juta. Perkirakan pertumbuhan dan tambahan pekerja, serta [[mk_elastis|elastisitas penyerapan]].`,
+   a:String.raw`⟦dik|\(g_Y=5\%\); \(g_A=3{,}2\%\); \(L=140\) juta.⟧⟦tanya|\(g_L\), tambahan pekerja, \(\varepsilon\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Pertumbuhan pekerja|\(g_L\approx g_Y-g_A=5-3{,}2=1{,}8\%\)⟧⟦langkah|2|Tambahan pekerja|\(0{,}018\times140=2{,}52\) juta orang⟧⟦langkah|3|Elastisitas|\(\varepsilon=\dfrac{1{,}8}{5}=0{,}36\)⟧⟦int|Setiap 1% pertumbuhan menyerap 0,36% pekerja. Bila produktivitas naik lebih cepat, penyerapan tenaga kerja lebih kecil untuk pertumbuhan yang sama.⟧`},
+  {q:String.raw`Anggaran klaim sebuah perusahaan asuransi Rp400 juta, realisasi Rp430 juta. Hitung selisih dan persentasenya, lalu kaitkan dengan kondisi pengangguran tinggi.`,
+   a:String.raw`⟦dik|Anggaran Rp400 juta; realisasi Rp430 juta.⟧⟦tanya|Selisih dan persentase selisih.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Selisih|\(430-400=+30\) juta (melebihi anggaran)⟧⟦langkah|2|Persentase|\(\dfrac{30}{400}\times100\%=7{,}5\%\)⟧⟦int|Klaim melebihi anggaran 7,5%. Saat pengangguran naik (mis. klaim jaminan kehilangan pekerjaan), pos klaim cenderung melampaui anggaran sehingga cadangan dan skenario ekonomi perlu dikaji ulang.⟧`},
  ],
  "makro-2":[
-  {q:String.raw`\(\pi^e=3\%\), \(\alpha=0{,}5\), \(u_n=5\%\), \(v=0\). Hitung inflasi bila pengangguran 3,5%.`,
-   a:String.raw`<p><b>Diketahui:</b> \(\pi^e=3\); \(\alpha=0{,}5\); \(u_n=5\); \(u=3{,}5\).</p>
-⟦langkah|1|Masukkan|\(\pi=3-0{,}5(3{,}5-5)\)⟧⟦langkah|2|Hitung|\(\pi=3+0{,}75=3{,}75\%\)⟧
-⟦int|Pengangguran 1,5 poin di bawah alamiah menambah inflasi 0,75 poin di atas ekspektasi.⟧`},
-  {q:String.raw`Ekspektasi adaptif \(\pi_t^e=\pi_{t-1}\), \(\pi_0=2\%\), \(\alpha=0{,}5\), \(u_n=5\%\), pengangguran ditahan 4%. (a) Hitung \(\pi_1,\pi_2,\pi_3\). (b) Tahun ke berapa inflasi mencapai 5%?`,
-   a:String.raw`<p><b>Diketahui:</b> tambahan per tahun \(-\alpha(u-u_n)=-0{,}5(4-5)=+0{,}5\) poin.</p>
-⟦langkah|1|(a)|\(\pi_1=2+0{,}5=2{,}5\%\); \(\pi_2=3{,}0\%\); \(\pi_3=3{,}5\%\)⟧⟦langkah|2|(b) Rumus umum|\(\pi_t=2+0{,}5t\). Setel \(=5\): \(t=6\)⟧
-⟦int|Inflasi terus meningkat 0,5 poin per tahun selama \(u\) ditahan di bawah \(u_n\): tahun ke-6 mencapai 5%. Bukan sekali naik, melainkan dipercepat.⟧`},
-  {q:String.raw`\(\pi^e=2\%\), \(\alpha=0{,}5\), \(u_n=5\%\). Harga energi melonjak sehingga \(v=+1{,}5\) dan pengangguran 6%. (a) Hitung inflasi. (b) Mengapa ini sulit dijelaskan kurva Phillips sederhana?`,
-   a:String.raw`<p><b>Diketahui:</b> \(\pi^e=2\), \(\alpha=0{,}5\), \(u_n=5\), \(v=1{,}5\), \(u=6\).</p>
-⟦langkah|1|(a)|\(\pi=2-0{,}5(6-5)+1{,}5=3\%\)⟧⟦langkah|2|(b)|Pada kurva sederhana (tanpa \(v\)): \(\pi=2-0{,}5=1{,}5\%\), jadi pengangguran naik harusnya menurunkan inflasi.⟧
-⟦int|Guncangan penawaran menggeser SRPC ke atas sehingga inflasi dan pengangguran naik bersamaan (stagflasi): 3% versus 1,5% tanpa guncangan.⟧`},
-  {q:String.raw`Bank sentral ingin menurunkan inflasi dari 9% ke 4% dengan sacrifice ratio 2. Dengan Okun versi kesenjangan \(c=0{,}4\), hitung kehilangan output kumulatif dan pengangguran siklis kumulatif.`,
-   a:String.raw`<p><b>Diketahui:</b> \(\Delta\pi=5\) poin; SR \(=2\); \(c=0{,}4\).</p>
-⟦langkah|1|Kehilangan output|\(2\times5=10\%\) PDB tahunan⟧⟦langkah|2|Pengangguran|\(0{,}4\times10=4\) poin-tahun⟧
-⟦int|Misalnya pengangguran siklis 2 poin selama 2 tahun. Biayanya lebih kecil bila ekspektasi inflasi kredibel dan terjangkar.⟧`},
-  {q:String.raw`NKPC dengan \(\beta=0{,}98\), \(E[\pi_{t+1}]=3\%\), \(\kappa=0{,}15\), kesenjangan output \(x=-2\%\). Hitung \(\pi_t\) dan tafsirkan.`,
-   a:String.raw`<p><b>Diketahui:</b> \(\beta=0{,}98\), \(E\pi_{+1}=3\), \(\kappa=0{,}15\), \(x=-2\).</p>
-⟦langkah|1|Ekspektasi|\(0{,}98\times3=2{,}94\)⟧⟦langkah|2|Output gap|\(0{,}15\times(-2)=-0{,}30\)⟧⟦langkah|3|Jumlah|\(\pi_t=2{,}94-0{,}30=2{,}64\%\)⟧
-⟦int|Output di bawah potensial menekan inflasi 0,3 poin di bawah bagian ekspektasi.⟧`},
-  {q:String.raw`Gunakan data Indonesia: 2021 (inflasi 1,87; TPT 6,49), 2022 (5,51; 5,86), 2023 (2,61; 5,32), 2024 (1,57; 4,91). Pada pasangan tahun mana hubungan sesuai trade-off Phillips? Jelaskan.`,
-   a:String.raw`<p><b>Diketahui:</b> data empat tahun. <b>Ditanyakan:</b> kesesuaian dengan Phillips.</p>
-⟦langkah|1|2021→2022|\(\Delta\pi=+3{,}64\), \(\Delta\text{TPT}=-0{,}63\): inflasi naik, TPT turun, <b>sesuai</b>⟧⟦langkah|2|2022→2023|\(\Delta\pi=-2{,}90\), \(\Delta\text{TPT}=-0{,}54\): keduanya turun, <b>tidak sesuai</b>⟧⟦langkah|3|2023→2024|\(\Delta\pi=-1{,}04\), \(\Delta\text{TPT}=-0{,}41\): keduanya turun, <b>tidak sesuai</b>⟧
-⟦int|Hubungan tidak tetap karena inflasi juga dipengaruhi pangan, energi, kurs, dan ekspektasi (faktor \(v\) dan \(\pi^e\)). Lima pengamatan hanyalah deskripsi, bukan uji ekonometrika.⟧`},
+  {q:String.raw`Diketahui \(\pi^e=4\%\), \(u_n=6\%\), \(\alpha=0{,}4\), dan \(u=5\%\). Hitung inflasi menurut [[mk_srpc|kurva Phillips]] yang diperluas.`,
+   a:String.raw`⟦dik|\(\pi^e=4\%\); \(u_n=6\%\); \(\alpha=0{,}4\); \(u=5\%\).⟧⟦tanya|\(\pi\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Pakai rumus|\(\pi=\pi^e-\alpha(u-u_n)\)⟧⟦langkah|2|Hitung|\(\pi=4-0{,}4(5-6)=4+0{,}4=4{,}4\%\)⟧⟦int|Pengangguran 1 poin di bawah alamiah menaikkan inflasi 0,4 poin di atas ekspektasi menjadi 4,4%.⟧`},
+  {q:String.raw`Dengan ekspektasi adaptif \(\pi^e_t=\pi_{t-1}\), \(\pi^e_1=2\%\), \(u_n=6\%\), \(\alpha=0{,}5\), dan pengangguran ditahan 4,5% selama empat tahun, hitung inflasi tahun ke-1 sampai ke-4.`,
+   a:String.raw`⟦dik|\(\pi^e_1=2\%\); \(u_n=6\%\); \(\alpha=0{,}5\); \(u=4{,}5\%\).⟧⟦tanya|\(\pi_1,\dots,\pi_4\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Tekanan per tahun|\(-0{,}5(4{,}5-6)=+0{,}75\) poin⟧⟦langkah|2|Iterasi|\(\pi_1=2{,}75\%\), \(\pi_2=3{,}50\%\), \(\pi_3=4{,}25\%\), \(\pi_4=5{,}00\%\)⟧⟦int|Inflasi naik 0,75 poin tiap tahun tanpa henti selama pengangguran ditahan di bawah \(u_n\): inflasi yang dipercepat. Trade-off tidak permanen.⟧`},
+  {q:String.raw`Ekspektasi inflasi 3%, pengangguran sama dengan alamiah, tetapi terjadi [[mk_guncangan|guncangan penawaran]] \(v=+2\) poin. Hitung inflasi dan jelaskan mengapa ini disebut stagflasi.`,
+   a:String.raw`⟦dik|\(\pi^e=3\%\); \(u=u_n\); \(v=+2\).⟧⟦tanya|\(\pi\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Rumus|\(\pi=\pi^e-\alpha(u-u_n)+v\)⟧⟦langkah|2|Hitung|\(\pi=3-\alpha(0)+2=5\%\)⟧⟦int|Inflasi naik 2 poin walau pengangguran tidak turun. Bila guncangan itu juga menekan output sehingga \(u\) naik, inflasi dan pengangguran naik bersamaan: stagflasi.⟧`},
+  {q:String.raw`Pada [[mk_nkpc|NKPC]] \(\pi_t=\beta E_t\pi_{t+1}+\kappa x_t\) dengan \(\beta=0{,}98\), \(E_t\pi_{t+1}=2{,}5\%\), \(\kappa=0{,}05\), dan kesenjangan output \(-3\%\). Hitung inflasi.`,
+   a:String.raw`⟦dik|\(\beta=0{,}98\); \(E_t\pi_{t+1}=2{,}5\%\); \(\kappa=0{,}05\); \(x=-3\%\).⟧⟦tanya|\(\pi_t\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Bagian ekspektasi|\(0{,}98\times2{,}5=2{,}45\)⟧⟦langkah|2|Bagian output gap|\(0{,}05\times(-3)=-0{,}15\)⟧⟦langkah|3|Jumlahkan|\(\pi_t=2{,}45-0{,}15=2{,}30\%\)⟧⟦int|Output di bawah potensial menekan inflasi 0,15 poin; efeknya kecil karena \(\kappa\) kecil (harga kaku).⟧`},
+  {q:String.raw`Bank sentral menurunkan inflasi dari 6% ke 3% dan ekonomi kehilangan output kumulatif 9% dari PDB. Hitung [[mk_sacrifice|sacrifice ratio]] dan jelaskan peran ekspektasi.`,
+   a:String.raw`⟦dik|Penurunan inflasi \(=3\) poin; kehilangan output \(=9\%\) PDB.⟧⟦tanya|Sacrifice ratio.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Bagi|\(SR=\dfrac{9}{3}=3\)⟧⟦int|Tiap 1 poin disinflasi menelan 3% PDB kumulatif. Bila ekspektasi terjangkar karena bank sentral kredibel, angka ini lebih kecil; bila ekspektasi tinggi, lebih mahal.⟧`},
+  {q:String.raw`Data Indonesia: 2022→2023 inflasi turun dari 5,51% ke 2,61%, TPT turun dari 5,86% ke 5,32%. Apakah ini sesuai trade-off Phillips? Jelaskan.`,
+   a:String.raw`⟦dik|Inflasi: \(5{,}51\%\to2{,}61\%\) (turun). TPT: \(5{,}86\%\to5{,}32\%\) (turun).⟧⟦tanya|Sesuaikah dengan trade-off jangka pendek?⟧<p><b>Pembahasan</b></p>⟦langkah|1|Arah perubahan|Trade-off menuntut arah <i>berlawanan</i> (inflasi turun, pengangguran naik). Di sini keduanya turun, searah.⟧⟦langkah|2|Penyebab lain|Inflasi 2022 didorong sisi penawaran (energi, pangan, kurs), bukan permintaan, sehingga mereda tanpa menaikkan pengangguran.⟧⟦int|Tidak sesuai trade-off sederhana. Itu menunjukkan Kurva Phillips harus dibaca bersama guncangan penawaran, kurs, dan ekspektasi (analisis hanya 5 observasi, jadi bersifat deskriptif).⟧`},
+  {q:String.raw`Upah nominal buruh naik 4% saat inflasi 6%. Hitung perubahan upah riil.`,
+   a:String.raw`⟦dik|Upah nominal \(+4\%\); inflasi \(6\%\).⟧⟦tanya|Perubahan upah riil.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Hitung|\(\dfrac{1{,}04}{1{,}06}-1=-0{,}0189\approx-1{,}9\%\)⟧⟦int|Upah riil turun sekitar 1,9%: walau angka gaji naik, daya beli menurun. Pekerja akan menuntut upah lebih tinggi sehingga SRPC bergeser ke atas.⟧`},
  ],
  "makro-3":[
-  {q:String.raw`\(C=800\), \(I=250\), \(G=200\), ekspor 150, impor 120 (triliun). Hitung AD dan porsi konsumsi.`,
-   a:String.raw`<p><b>Diketahui:</b> \(C=800\), \(I=250\), \(G=200\), \(X=150\), \(M=120\).</p>
-⟦langkah|1|Ekspor neto|\(150-120=30\)⟧⟦langkah|2|AD|\(800+250+200+30=1.280\) triliun⟧⟦langkah|3|Porsi C|\(800/1.280=62{,}5\%\)⟧
-⟦int|Konsumsi menyumbang sekitar 62,5% AD. Ekspor neto positif menambah permintaan.⟧`},
-  {q:String.raw`Tabungan Rp200 juta, \(c=0{,}04\). (a) Kekayaan riil bila harga naik 25%. (b) Perubahan konsumsi. (c) Kekayaan riil bila harga turun 20%.`,
-   a:String.raw`<p><b>Diketahui:</b> \(W=200\), \(c=0{,}04\).</p>
-⟦langkah|1|(a)|\(W/P=200/1{,}25=160\) juta (turun 40)⟧⟦langkah|2|(b)|\(\Delta C=0{,}04\times(-40)=-1{,}6\) juta⟧⟦langkah|3|(c)|\(W/P=200/0{,}80=250\) juta⟧
-⟦int|Nominal sama, daya beli berubah. Harga naik mengurangi konsumsi, harga turun menambahnya: inilah efek kekayaan.⟧`},
-  {q:String.raw`KPR Rp300 juta, tenor 10 tahun. Hitung cicilan bulanan pada bunga 8% dan 9%. Berapa tambahan total pembayaran?`,
-   a:String.raw`<p><b>Diketahui:</b> \(P=300\) juta, \(n=120\) bulan.</p>
-⟦langkah|1|Bunga 8%|\(r=0{,}08/12\); \(A=300\cdot\dfrac{r}{1-(1+r)^{-120}}\approx3{,}640\) juta⟧⟦langkah|2|Bunga 9%|\(r=0{,}0075\); \(A\approx3{,}800\) juta⟧⟦langkah|3|Selisih|\(\approx0{,}160\) juta per bulan; total bayar \(436{,}8\to456{,}0\) juta, tambahan sekitar 19,3 juta⟧
-⟦int|Bunga naik 1 poin menaikkan cicilan sekitar Rp160 ribu per bulan sehingga sebagian orang menunda beli rumah, konsumsi turun, AD turun.⟧`},
-  {q:String.raw`Ekspor 120 dan impor 100. Setelah rupiah terdepresiasi, ekspor menjadi 135 dan impor 95. Hitung perubahan ekspor neto dan efeknya pada kurva AD.`,
-   a:String.raw`<p><b>Diketahui:</b> awal \(X-M=20\); akhir \(135-95=40\).</p>
-⟦langkah|1|Perubahan|\(\Delta(X-M)=40-20=+20\)⟧⟦langkah|2|Efek|\(\Delta AD=+20\) pada tiap tingkat harga⟧
-⟦int|Depresiasi membuat barang domestik lebih murah bagi luar negeri: ekspor naik, impor turun, AD bergeser ke kanan.⟧`},
-  {q:String.raw`MPC = 0,75 dan investasi naik 80 triliun. (a) Hitung \(k\) dan \(\Delta Y\). (b) Bagaimana bila MPC = 0,9?`,
-   a:String.raw`<p><b>Diketahui:</b> \(\Delta I=80\).</p>
-⟦langkah|1|(a)|\(k=1/(1-0{,}75)=4\Rightarrow\Delta Y=320\) triliun⟧⟦langkah|2|(b)|\(k=1/(1-0{,}9)=10\Rightarrow\Delta Y=800\) triliun⟧
-⟦int|MPC makin besar, multiplier makin besar. Penerima yang cenderung membelanjakan lebih banyak membuat efek lebih kuat.⟧`},
-  {q:String.raw`MPS = 0,15; MPT = 0,20; MPM = 0,15. Belanja pemerintah naik 150 miliar. Hitung multiplier dan \(\Delta Y\). Bandingkan dengan multiplier bila hanya ada tabungan.`,
-   a:String.raw`<p><b>Diketahui:</b> \(\text{MPS}=0{,}15\), \(\text{MPT}=0{,}20\), \(\text{MPM}=0{,}15\), \(\Delta G=150\).</p>
-⟦langkah|1|Kebocoran|\(0{,}15+0{,}20+0{,}15=0{,}50\)⟧⟦langkah|2|\(k\) dan \(\Delta Y\)|\(k=2\); \(\Delta Y=300\) miliar⟧⟦langkah|3|Tanpa pajak dan impor|\(k=1/0{,}15\approx6{,}67\); \(\Delta Y\approx1.000\) miliar⟧
-⟦int|Pajak dan impor memangkas multiplier dari sekitar 6,7 menjadi 2: kebocoran sangat mengurangi daya ungkit belanja.⟧`},
-  {q:String.raw`MPC = 0,8. Pajak naik 50 miliar. (a) Hitung perubahan pendapatan. (b) Bila belanja pemerintah juga naik 50 miliar (anggaran berimbang), berapa total perubahan?`,
-   a:String.raw`<p><b>Diketahui:</b> \(\text{MPC}=0{,}8\), \(\Delta T=50\).</p>
-⟦langkah|1|(a) Pengganda pajak|\(k_T=-\dfrac{0{,}8}{0{,}2}=-4\Rightarrow\Delta Y=-200\)⟧⟦langkah|2|(b) Belanja|\(k=5\Rightarrow\Delta Y=+250\); total \(=250-200=+50\)⟧
-⟦int|Pengganda belanja lebih kuat daripada pengganda pajak (5 versus 4), sehingga anggaran berimbang tetap menaikkan pendapatan sebesar jumlah belanjanya (pengganda 1).⟧`},
+  {q:String.raw`Konsumsi Rp700 triliun, investasi Rp250 triliun, belanja pemerintah Rp180 triliun, ekspor Rp120 triliun, impor Rp150 triliun. Hitung [[mk_ad|AD]].`,
+   a:String.raw`⟦dik|\(C=700\); \(I=250\); \(G=180\); \(X=120\); \(M=150\).⟧⟦tanya|\(AD\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Ekspor neto|\(X-M=120-150=-30\)⟧⟦langkah|2|Jumlahkan|\(AD=700+250+180-30=1.100\)⟧⟦int|AD Rp1.100 triliun. Ekspor neto negatif mengurangi AD (impor lebih besar dari ekspor).⟧`},
+  {q:String.raw`Seseorang memiliki tabungan Rp200 juta. Tingkat harga naik dari 100 menjadi 125. Dengan \(c=0{,}05\), hitung perubahan kekayaan riil dan konsumsi ([[mk_pigou|efek kekayaan]]).`,
+   a:String.raw`⟦dik|\(W=200\) juta; \(P:100\to125\); \(c=0{,}05\).⟧⟦tanya|\(\Delta(W/P)\) dan \(\Delta C\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Kekayaan riil awal|\(W/P=200/1=200\) juta (indeks 100 = 1)⟧⟦langkah|2|Kekayaan riil baru|\(200/1{,}25=160\) juta sehingga turun 40 juta⟧⟦langkah|3|Perubahan konsumsi|\(\Delta C=0{,}05\times(-40)=-2\) juta⟧⟦int|Harga naik 25% memangkas daya beli tabungan 20%, dan konsumsi turun Rp2 juta: salah satu jalur lereng negatif AD.⟧`},
+  {q:String.raw`MPC = 0,75 dan belanja pemerintah naik Rp200 miliar. Hitung MPS, [[mk_multiplier|multiplier]], dan perubahan pendapatan nasional.`,
+   a:String.raw`⟦dik|\(MPC=0{,}75\); \(\Delta G=200\) miliar.⟧⟦tanya|\(MPS\), \(k\), \(\Delta Y\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|MPS|\(MPS=1-0{,}75=0{,}25\)⟧⟦langkah|2|Multiplier|\(k=\dfrac{1}{0{,}25}=4\)⟧⟦langkah|3|Pendapatan|\(\Delta Y=4\times200=800\) miliar⟧⟦int|Belanja Rp200 miliar menambah pendapatan Rp800 miliar (empat kali), di atas asumsi tanpa pajak dan impor.⟧`},
+  {q:String.raw`MPS 0,15; MPT 0,15; MPM 0,10. Investasi naik Rp80 triliun. Hitung [[mk_bocor|multiplier dengan kebocoran]] dan tambahan pendapatan; bandingkan dengan \(k=1/MPS\).`,
+   a:String.raw`⟦dik|\(MPS=0{,}15\); \(MPT=0{,}15\); \(MPM=0{,}10\); \(\Delta I=80\).⟧⟦tanya|\(k\), \(\Delta Y\), dan perbandingan.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Kebocoran|\(0{,}15+0{,}15+0{,}10=0{,}40\)⟧⟦langkah|2|Multiplier|\(k=\dfrac{1}{0{,}40}=2{,}5\)⟧⟦langkah|3|Pendapatan|\(\Delta Y=2{,}5\times80=200\) triliun⟧⟦langkah|4|Tanpa pajak dan impor|\(k=\dfrac{1}{0{,}15}\approx6{,}67\) sehingga \(\Delta Y\approx533\) triliun⟧⟦int|Kebocoran pajak dan impor memangkas dampak dari sekitar Rp533 triliun menjadi Rp200 triliun.⟧`},
+  {q:String.raw`Ekspor turun Rp40 miliar dan MPC = 0,6. Hitung perubahan pendapatan nasional dan sebutkan arah pergeseran AD.`,
+   a:String.raw`⟦dik|\(\Delta E=-40\) miliar; \(MPC=0{,}6\).⟧⟦tanya|\(\Delta Y\) dan arah pergeseran AD.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Multiplier|\(k=\dfrac{1}{1-0{,}6}=2{,}5\)⟧⟦langkah|2|Pendapatan|\(\Delta Y=2{,}5\times(-40)=-100\) miliar⟧⟦int|Multiplier bekerja dua arah: penurunan ekspor Rp40 miliar mengurangi pendapatan Rp100 miliar dan menggeser kurva AD ke kiri sebesar itu.⟧`},
+  {q:String.raw`Tentukan apakah kejadian berikut [[mk_gerak|gerak sepanjang kurva]] atau [[mk_geser|pergeseran kurva AD]]: (a) tingkat harga umum turun; (b) tarif pajak penghasilan diturunkan; (c) rupiah terdepresiasi sehingga ekspor naik.`,
+   a:String.raw`⟦dik|Tiga kejadian (a), (b), (c).⟧⟦tanya|Jenis perubahan pada kurva AD.⟧<p><b>Pembahasan</b></p>⟦langkah|1|(a) Harga umum turun|Perubahan \(P\) → <b>gerak sepanjang kurva</b>: output yang diminta naik⟧⟦langkah|2|(b) Pajak turun|Faktor non-harga (naikkan \(C\)) → <b>pergeseran ke kanan</b>⟧⟦langkah|3|(c) Depresiasi|Ekspor neto naik, faktor non-harga → <b>pergeseran ke kanan</b>⟧⟦int|Kunci: bila <i>tingkat harga umum</i> yang berubah, titik bergerak pada kurva; bila penyebabnya komponen C, I, G, atau X − M, seluruh kurva bergeser.⟧`},
+  {q:String.raw`Pengeluaran otonom naik Rp50 miliar, MPC = 0,6. Hitung tambahan pendapatan pada putaran 1, 2, 3 dan total akhirnya.`,
+   a:String.raw`⟦dik|\(\Delta E=50\); \(MPC=0{,}6\).⟧⟦tanya|Tambahan putaran 1 sampai 3 dan total.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Putaran|1: 50; 2: \(50\times0{,}6=30\); 3: \(30\times0{,}6=18\)⟧⟦langkah|2|Jumlah tiga putaran|\(50+30+18=98\) miliar⟧⟦langkah|3|Total akhir|\(\Delta Y=\dfrac{50}{1-0{,}6}=125\) miliar⟧⟦int|Tiga putaran baru menghasilkan Rp98 miliar dari batas Rp125 miliar. Sisanya datang dari putaran berikutnya yang makin kecil.⟧`},
  ],
  "makro-4":[
-  {q:String.raw`Biaya keranjang tahun dasar Rp1.500.000 dan tahun berjalan Rp1.635.000. Hitung IHK dan tafsirkan.`,
-   a:String.raw`<p><b>Diketahui:</b> dasar \(=1.500.000\); berjalan \(=1.635.000\).</p>
-⟦langkah|1|IHK|\(\dfrac{1.635.000}{1.500.000}\times100=109\)⟧
-⟦int|Keranjang yang sama kini 9% lebih mahal dibanding tahun dasar.⟧`},
-  {q:String.raw`IHK bulan lalu 104,0 dan bulan ini 107,12. Hitung laju inflasi dan jelaskan mengapa jawabannya bukan 3,12%.`,
-   a:String.raw`<p><b>Diketahui:</b> \(\text{IHK}_{t-1}=104{,}0\), \(\text{IHK}_t=107{,}12\).</p>
-⟦langkah|1|Selisih|\(107{,}12-104{,}0=3{,}12\) poin⟧⟦langkah|2|Laju|\(\dfrac{3{,}12}{104{,}0}\times100\%=3{,}0\%\)⟧
-⟦int|3,12 adalah selisih poin IHK, bukan persen. Inflasi dihitung relatif terhadap IHK pembanding.⟧`},
-  {q:String.raw`Beras berbobot 20% naik harga 4%, telur berbobot 3% naik 25%. Siapa yang lebih besar menyumbang inflasi?`,
-   a:String.raw`<p><b>Diketahui:</b> beras \(20\%\), +4%; telur \(3\%\), +25%.</p>
-⟦langkah|1|Beras|\(0{,}20\times4=0{,}80\) poin⟧⟦langkah|2|Telur|\(0{,}03\times25=0{,}75\) poin⟧
-⟦int|Walau telur naik jauh lebih tajam, beras menyumbang sedikit lebih besar karena porsi belanjanya besar.⟧`},
-  {q:String.raw`Tabungan Rp20.000.000 berbunga 4,5% per tahun, inflasi 6%. Hitung saldo, bunga riil, dan nilai riil saldo.`,
-   a:String.raw`<p><b>Diketahui:</b> \(S=20\) juta, \(i=4{,}5\%\), \(\pi=6\%\).</p>
-⟦langkah|1|Saldo|\(20\times1{,}045=20{,}9\) juta⟧⟦langkah|2|Bunga riil|\(r=\dfrac{1{,}045}{1{,}06}-1\approx-1{,}42\%\) (pendekatan \(-1{,}5\%\))⟧⟦langkah|3|Nilai riil|\(20{,}9/1{,}06\approx19{,}72\) juta, hilang sekitar Rp283 ribu daya beli⟧
-⟦int|Saldo nominal naik, tetapi daya belinya turun karena bunga di bawah inflasi.⟧`},
-  {q:String.raw`Anggaran bulanan Rp4.000.000, harga naik 8%. (a) Berapa belanja setara awal yang masih terbeli? (b) Berapa anggaran agar konsumsi tetap? (c) Bila gaji hanya naik 5%, berapa persen daya beli berubah?`,
-   a:String.raw`<p><b>Diketahui:</b> anggaran \(4.000.000\), \(\pi=8\%\).</p>
-⟦langkah|1|(a)|\(4.000.000/1{,}08\approx3.703.704\) (hilang sekitar 296.296)⟧⟦langkah|2|(b)|\(4.000.000\times1{,}08=4.320.000\)⟧⟦langkah|3|(c)|Gaji \(=4.200.000\); \(\dfrac{4{,}2}{4{,}32}-1\approx-2{,}78\%\)⟧
-⟦int|Gaji naik tidak cukup menutup inflasi sehingga upah riil turun sekitar 2,8%.⟧`},
-  {q:String.raw`Klasifikasikan jenis inflasinya: (a) harga pangan dan tiket naik menjelang lebaran; (b) harga BBM dinaikkan pemerintah; (c) rupiah melemah dari 15.000 ke 16.500 per dolar sehingga harga gandum impor naik; (d) pekerja menuntut kenaikan upah 10% karena memperkirakan inflasi 10%. Tentukan juga keparahan bila inflasi tahunan 7%, 45%, dan 180%.`,
-   a:String.raw`<p><b>Ditanyakan:</b> jenis inflasi dan keparahan.</p>
-⟦langkah|1|Jenis|(a) <b>demand-pull</b>; (b) <b>cost-push</b>; (c) <b>inflasi impor</b>; (d) <b>ekspektasi (bawaan)</b>.⟧⟦langkah|2|Keparahan|7%: <b>ringan</b> (kurang dari 10%); 45%: <b>berat</b> (30–100%); 180%: <b>hiperinflasi</b> (lebih dari 100%).⟧
-⟦int|Pada soal (c) pelemahan kurs sebesar \(16.500/15.000-1=10\%\) langsung menaikkan harga barang impor.⟧`},
-  {q:String.raw`Mengapa menaikkan suku bunga kurang ampuh melawan inflasi akibat cost-push (misalnya gangguan pasokan pangan)? Apa yang sebaiknya dilengkapi?`,
-   a:String.raw`<p><b>Penjelasan:</b></p>
-⟦langkah|1|Sumber masalah|Penyebabnya di sisi <b>penawaran</b> (biaya naik), sementara bunga menekan <b>permintaan</b>.⟧⟦langkah|2|Akibat|Menekan permintaan dapat menurunkan inflasi, tetapi dengan pengangguran naik dan pertumbuhan melambat (biaya besar).⟧⟦langkah|3|Pelengkap|Perkuat produksi dan ketahanan pasokan, jaga stok dan distribusi, koordinasi pusat-daerah, serta lindungi kelompok rentan.⟧
-⟦int|Respon kebijakan harus mengikuti sumber inflasi: analisis dahulu sebelum memilih alat.⟧`},
+  {q:String.raw`Biaya keranjang tahun dasar Rp1.500.000 dan tahun berjalan Rp1.680.000. Hitung [[mk_ihk|IHK]] dan tafsirkan.`,
+   a:String.raw`⟦dik|Dasar \(=1.500.000\); berjalan \(=1.680.000\).⟧⟦tanya|IHK.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Rumus|\(\text{IHK}=\dfrac{1.680.000}{1.500.000}\times100=112\)⟧⟦int|Keranjang yang sama kini 12% lebih mahal daripada tahun dasar.⟧`},
+  {q:String.raw`IHK Maret 125,0 dan IHK April 125,8. Hitung inflasi bulanan ([[mk_mtm|mtm]]). Mengapa angka 0,8 poin tidak boleh ditulis 0,8%?`,
+   a:String.raw`⟦dik|IHK Maret \(=125{,}0\); April \(=125{,}8\).⟧⟦tanya|Inflasi mtm.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Hitung|\(\dfrac{125{,}8-125{,}0}{125{,}0}\times100\%=0{,}64\%\)⟧⟦int|Inflasinya 0,64%. Selisih 0,8 adalah poin indeks, bukan persen; persen harus dihitung terhadap IHK pembanding.⟧`},
+  {q:String.raw`Telur naik 20% dengan bobot 3%; bensin naik 10% dengan bobot 4%. Hitung sumbangan masing-masing dan totalnya terhadap IHK.`,
+   a:String.raw`⟦dik|Telur: 20%, bobot 3%. Bensin: 10%, bobot 4%.⟧⟦tanya|Sumbangan tiap komoditas dan total.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Telur|\(20\%\times3\%=0{,}6\) poin⟧⟦langkah|2|Bensin|\(10\%\times4\%=0{,}4\) poin⟧⟦langkah|3|Total|\(0{,}6+0{,}4=1{,}0\) poin⟧⟦int|Kedua komoditas bersama menyumbang 1,0 poin. Bobot membuat kenaikan telur yang lebih besar persentasenya memberi sumbangan lebih besar hanya karena bobotnya cukup berarti.⟧`},
+  {q:String.raw`Tabungan Rp20 juta berbunga 4% setahun, inflasi 6%. Hitung saldo akhir, nilai riil, dan bunga riil.`,
+   a:String.raw`⟦dik|Tabungan Rp20 juta; \(r=4\%\); \(\pi=6\%\).⟧⟦tanya|Saldo nominal, nilai riil, \(r_{\text{riil}}\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Saldo nominal|\(20\times1{,}04=20{,}8\) juta⟧⟦langkah|2|Nilai riil|\(\dfrac{20{,}8}{1{,}06}\approx19{,}62\) juta⟧⟦langkah|3|Bunga riil|\(\dfrac{1{,}04}{1{,}06}-1\approx-1{,}9\%\)⟧⟦int|Saldo bertambah Rp0,8 juta, tetapi daya belinya turun sekitar 1,9%: nilai uang tergerus inflasi.⟧`},
+  {q:String.raw`Klasifikasikan inflasi tahunan negara A = 8%, B = 45%, C = 250%, D = 15% menurut tingkat keparahan.`,
+   a:String.raw`⟦dik|A 8%; B 45%; C 250%; D 15% per tahun.⟧⟦tanya|Klasifikasi.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Bandingkan batas|Ringan &lt; 10%; sedang 10–30%; berat 30–100%; hiperinflasi &gt; 100%⟧⟦langkah|2|Hasil|A ringan; B berat; C [[mk_hiperinflasi|hiperinflasi]]; D sedang⟧⟦int|Makin tinggi tingkatnya, makin besar risiko hilangnya kepercayaan pada uang, dengan hiperinflasi sebagai kasus ekstrem.⟧`},
+  {q:String.raw`Gaji Rp5.000.000 tidak naik, sedangkan inflasi 5%. Berapa daya beli gaji itu dan berapa yang hilang?`,
+   a:String.raw`⟦dik|Gaji Rp5.000.000; inflasi 5%.⟧⟦tanya|Daya beli riil dan kehilangan daya beli.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Daya beli|\(\dfrac{5.000.000}{1{,}05}\approx4.761.905\)⟧⟦langkah|2|Selisih|\(5.000.000-4.761.905\approx238.095\)⟧⟦int|Gaji nominal tetap, tetapi daya belinya turun sekitar Rp238 ribu atau 4,8%. Inilah alasan inflasi paling memukul pekerja berpenghasilan tetap.⟧`},
+  {q:String.raw`Harga energi global naik dan rupiah melemah sehingga biaya produksi naik, sementara permintaan domestik biasa-biasa saja. Jenis inflasi apa ini dan kebijakan apa yang lebih tepat?`,
+   a:String.raw`⟦dik|Biaya energi naik; rupiah melemah; permintaan domestik normal.⟧⟦tanya|Jenis inflasi dan arah kebijakan.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Diagnosis|Penyebab dari sisi biaya dan impor, jadi [[mk_costpush|cost-push]] dan [[mk_inflasiimpor|inflasi impor]], bukan demand-pull⟧⟦langkah|2|Kebijakan|Pengetatan moneter berlebihan akan menekan permintaan yang tidak bermasalah; sisi penawaran (pasokan, distribusi, subsidi tepat sasaran) dan stabilisasi kurs perlu ditangani⟧⟦int|Obat harus sesuai penyakit. Pengetatan menurunkan inflasi tetapi bisa menambah pengangguran (trade-off), jadi pada cost-push kombinasi kebijakan dan penguatan pasokan lebih tepat.⟧`},
  ],
  "makro-5":[
-  {q:String.raw`Ekonomi pada \(Y^*=Y=8.000\) triliun, \(u=u_n=5\%\), \(\pi^e=2{,}5\%\), MPC = 0,75, \(\Delta G=80\) triliun, Okun \(c=0{,}5\), Phillips \(\alpha=0{,}4\). Hitung \(\Delta Y\), gap, \(u\), dan \(\pi\).`,
-   a:String.raw`<p><b>Diketahui:</b> \(Y^*=8.000\); \(\text{MPC}=0{,}75\); \(\Delta G=80\); \(c=0{,}5\); \(\alpha=0{,}4\); \(\pi^e=2{,}5\).</p>
-⟦langkah|1|Multiplier|\(k=1/(1-0{,}75)=4\Rightarrow\Delta Y=320\)⟧⟦langkah|2|Gap|\(320/8.000=+4\%\)⟧⟦langkah|3|Okun|\(u-u_n=-0{,}5\times4=-2\Rightarrow u=3\%\)⟧⟦langkah|4|Phillips|\(\pi=2{,}5-0{,}4(3-5)=2{,}5+0{,}8=3{,}3\%\)⟧
-⟦int|Inflasi 3,3% masih di dalam rentang sasaran 1,5%–3,5%, tetapi dekat batas atas. Jika \(\Delta G\) dipertahankan dan ekspektasi adaptif, tahun berikutnya \(\pi=3{,}3+0{,}8=4{,}1\%\), melampaui sasaran. Ingat: multiplier ini batas atas (harga tetap, tanpa kebocoran).⟧`},
-  {q:String.raw`Ikuti lingkaran sebab-akibat: tentukan arah (naik atau turun) untuk AD, output, pengangguran, dan tekanan inflasi pada peristiwa (a) pemotongan pajak penghasilan, (b) kenaikan BI-Rate, (c) harga minyak dunia melonjak.`,
-   a:String.raw`<table><tr><th style="text-align:left">Peristiwa</th><th>AD</th><th>Output</th><th>Pengangguran</th><th>Tekanan inflasi</th></tr>
-<tr><td style="text-align:left">(a) Pajak turun</td><td>geser kanan ↑</td><td>↑</td><td>↓</td><td>↑</td></tr>
-<tr><td style="text-align:left">(b) BI-Rate naik</td><td>geser kiri ↓</td><td>↓</td><td>↑</td><td>↓</td></tr>
-<tr><td style="text-align:left">(c) Minyak melonjak</td><td>(sisi penawaran)</td><td>↓</td><td>↑</td><td>↑ (stagflasi)</td></tr></table>
-<p><b>Interpretasi:</b> (a) dan (b) bekerja lewat permintaan agregat sehingga bergerak sepanjang SRPC (inflasi dan pengangguran berlawanan arah). (c) adalah guncangan penawaran \(v\): SRPC bergeser dan keduanya naik bersamaan.</p>`},
-  {q:String.raw`Tentukan apakah tiap kejadian merupakan <b>gerak sepanjang kurva</b> atau <b>pergeseran kurva</b>, dan kurva yang mana: (a) tingkat harga umum turun 5%; (b) harga saham naik tajam sehingga konsumen berbelanja lebih banyak; (c) ekspektasi inflasi naik 2 poin; (d) permintaan agregat naik sehingga pengangguran turun; (e) pertumbuhan potensial turun.`,
-   a:String.raw`<table><tr><th style="text-align:left">Kejadian</th><th>Jawaban</th></tr>
-<tr><td style="text-align:left">(a)</td><td><b>Gerak</b> sepanjang kurva AD (P berubah)</td></tr>
-<tr><td style="text-align:left">(b)</td><td><b>Geser</b> kurva AD ke kanan (C naik pada harga umum tetap; ini harga aset, bukan harga umum)</td></tr>
-<tr><td style="text-align:left">(c)</td><td><b>Geser</b> SRPC ke atas sebesar 2 poin</td></tr>
-<tr><td style="text-align:left">(d)</td><td><b>Gerak</b> sepanjang SRPC (A ke B)</td></tr>
-<tr><td style="text-align:left">(e)</td><td><b>Geser</b> garis Okun: titik \(\Delta u=0\) pindah ke \(g^*\) baru</td></tr></table>
-<p><b>Interpretasi:</b> variabel di sumbu penyebab gerak; variabel lain penyebab geser.</p>`},
+  {q:String.raw`Investasi pemerintah naik Rp60 triliun. MPS 0,25; MPT 0,05; MPM 0,10. PDB awal Rp5.000 triliun; pertumbuhan potensial dan awal 4%. Koefisien Okun 0,5; pengangguran awal 5,5% = alamiah; \(\alpha=0{,}4\); ekspektasi inflasi 3%. Hitung \(\Delta Y\), pertumbuhan baru, pengangguran baru, dan inflasi baru.`,
+   a:String.raw`⟦dik|\(\Delta I=60\); kebocoran \(=0{,}25+0{,}05+0{,}10=0{,}40\); \(Y_0=5.000\); \(g^*=g_0=4\%\); \(\beta=0{,}5\); \(U_0=u_n=5{,}5\%\); \(\alpha=0{,}4\); \(\pi^e=3\%\).⟧⟦tanya|\(\Delta Y\), \(g\), \(U\), \(\pi\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Multiplier|\(k=\dfrac{1}{0{,}40}=2{,}5\) sehingga \(\Delta Y=2{,}5\times60=150\) triliun⟧⟦langkah|2|Pertumbuhan|\(\dfrac{150}{5.000}=3\%\) sehingga \(g=4\%+3\%=7\%\)⟧⟦langkah|3|Okun|\(\Delta U=-0{,}5(7-4)=-1{,}5\) sehingga \(U=5{,}5-1{,}5=4{,}0\%\)⟧⟦langkah|4|Phillips|\(\pi=3-0{,}4(4{,}0-5{,}5)=3+0{,}6=3{,}6\%\)⟧⟦int|Stimulus menurunkan pengangguran 1,5 poin tetapi menaikkan inflasi 0,6 poin dan melampaui batas atas sasaran 3,5%. Bank sentral mungkin merespons dengan menaikkan suku bunga.⟧`},
+  {q:String.raw`Pemerintah ingin menurunkan pengangguran 1 poin. Koefisien Okun 0,5; pertumbuhan potensial 4%; PDB Rp8.000 triliun; kebocoran total 0,50. Berapa tambahan belanja pemerintah yang dibutuhkan (pendekatan satu tahun)?`,
+   a:String.raw`⟦dik|\(\Delta U=-1\); \(\beta=0{,}5\); \(g^*=4\%\); \(Y=8.000\); \(k=1/0{,}50=2\).⟧⟦tanya|\(\Delta G\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Pertumbuhan yang dibutuhkan|\(-1=-0{,}5(g-4)\) sehingga \(g=6\%\)⟧⟦langkah|2|Tambahan output|\(2\%\times8.000=160\) triliun⟧⟦langkah|3|Belanja|\(\Delta G=\dfrac{160}{2}=80\) triliun⟧⟦int|Perlu tambahan belanja sekitar Rp80 triliun. Angka ini kasar: multiplier dan Okun hanyalah pendekatan, dan stimulus sebesar itu bisa menaikkan inflasi.⟧`},
+  {q:String.raw`Ekspor turun Rp30 triliun, MPC 0,8, PDB Rp3.000 triliun, pertumbuhan awal = potensial = 5%, koefisien Okun 0,4, pengangguran awal 5%. Hitung pertumbuhan dan pengangguran baru.`,
+   a:String.raw`⟦dik|\(\Delta E=-30\); \(MPC=0{,}8\); \(Y=3.000\); \(g^*=5\%\); \(\beta=0{,}4\); \(U_0=5\%\).⟧⟦tanya|\(g\) baru dan \(U\) baru.⟧<p><b>Pembahasan</b></p>⟦langkah|1|Multiplier|\(k=\dfrac{1}{0{,}2}=5\) sehingga \(\Delta Y=5\times(-30)=-150\)⟧⟦langkah|2|Pertumbuhan|\(\dfrac{-150}{3.000}=-5\%\) sehingga \(g=5-5=0\%\)⟧⟦langkah|3|Okun|\(\Delta U=-0{,}4(0-5)=+2\) sehingga \(U=7\%\)⟧⟦int|Penurunan ekspor kecil (1% PDB) diperkuat multiplier menjadi kontraksi 5%, menghentikan pertumbuhan dan menaikkan pengangguran 2 poin.⟧`},
+  {q:String.raw`Kaitkan tiap kejadian dengan bab dan konsep yang menjelaskannya: (a) BPS melaporkan TPT 4,65%; (b) BI menaikkan BI-Rate; (c) harga BBM naik sehingga inflasi dan pengangguran naik bersamaan; (d) belanja Rp1 menjadi tambahan pendapatan Rp2.`,
+   a:String.raw`⟦dik|Empat kejadian (a) sampai (d).⟧⟦tanya|Bab dan konsep.⟧<p><b>Pembahasan</b></p>⟦langkah|1|(a) TPT 4,65%|Bab 1: pengukuran pengangguran ([[mk_tpt|TPT]])⟧⟦langkah|2|(b) BI-Rate naik|Bab 2 dan 4: kebijakan moneter kontraktif; Bab 3: efek suku bunga menekan AD⟧⟦langkah|3|(c) BBM naik|Bab 4: cost-push; Bab 2: [[mk_stagflasi|stagflasi]] (SRPC bergeser ke atas)⟧⟦langkah|4|(d) Rp1 menjadi Rp2|Bab 3: efek multiplier dengan \(k=2\)⟧⟦int|Keempat bab saling berkaitan: konsep yang sama muncul dari sudut berbeda.⟧`},
+  {q:String.raw`BI-Rate 5,75% dan inflasi tahunan 3,23%. Hitung [[mk_birate|bunga riil]] dan tafsirkan sikap kebijakan moneter.`,
+   a:String.raw`⟦dik|\(r=5{,}75\%\); \(\pi=3{,}23\%\).⟧⟦tanya|\(r_{\text{riil}}\).⟧<p><b>Pembahasan</b></p>⟦langkah|1|Rumus|\(r_{\text{riil}}=\dfrac{1+r}{1+\pi}-1=\dfrac{1{,}0575}{1{,}0323}-1\)⟧⟦langkah|2|Hitung|\(\approx0{,}0244=2{,}44\%\) (pendekatan \(r-\pi=2{,}52\%\))⟧⟦int|Bunga riil positif sekitar 2,4%: stance cukup ketat. Ini sejalan dengan tujuan menjaga rupiah dan inflasi dalam sasaran, dengan harga berupa tekanan pada kredit dan pertumbuhan.⟧`},
  ],
 };
