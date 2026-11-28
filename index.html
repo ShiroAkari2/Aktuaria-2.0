@@ -4,10 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Catatan Aktuaria</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600&display=swap">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#0f5c63">
+<meta name="theme-color" id="themeColor" content="#f5f8fc">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -16,8 +20,16 @@
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
 </head>
 <body>
-<a class="home" href="#home">← Beranda</a>
+<header class="bar">
+<a class="home" href="#home" aria-label="Ke beranda"><span aria-hidden="true">←</span><span class="lbl">&nbsp;Beranda</span></a>
 <div class="picks"><select class="pick" id="pick" aria-label="Pilih mata kuliah"></select><select class="pick" id="chap" aria-label="Pilih bab"></select></div>
+<div class="tools">
+<button class="tool" id="btnSearch" type="button" aria-label="Cari bab atau istilah" title="Cari (Ctrl K)">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg><span class="kbd">Ctrl K</span>
+</button>
+<button class="tool" id="btnTheme" type="button" aria-label="Ganti tema" title="Ganti tema"></button>
+</div>
+</header>
 <main><div id="content"><noscript>Halaman ini membutuhkan JavaScript.</noscript></div></main>
 
 <script src="data/glosarium.js"></script>

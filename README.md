@@ -1,11 +1,11 @@
 # Catatan Aktuaria
 
-Catatan belajar dengan istilah yang muncul saat kursor diarahkan (definisi, rumus, contoh).
+Catatan belajar dengan istilah yang muncul saat kursor diarahkan atau saat diketuk di layar sentuh (definisi, rumus, contoh).
 
 ## Struktur
 - `index.html`: kerangka halaman (jarang diubah)
 - `css/style.css`: tampilan
-- `js/app.js`: mesin hover, pindah bab, latihan soal (jarang diubah)
+- `js/app.js`: mesin kartu istilah, pencarian, tema, progres, pindah bab, latihan soal (jarang diubah)
 - `data/glosarium.js`: semua istilah (`T`), dipakai bersama oleh semua matkul
 - `data/matkeu.js`, `data/statmat.js`, `data/pma.js`: isi bab per matkul
 - `data/latihan.js`: latihan soal per bab
@@ -35,3 +35,10 @@ Tambahkan satu blok `{id:"matkul-N", t:"Judul", h:String.raw\`...\`}` di daftar 
 - `⟦int|teks⟧` kotak Interpretasi, `⟦bukti|teks⟧` kotak Bukti, `⟦def|teks⟧` kotak Definisi (di samping `soal`, `dik`, `tanya`, `teorema`).
 - Gambar kurva (SVG) memakai kelas `.fig` dan `.pl-*` di `css/style.css`; garis waktu vertikal `.vt`; kartu dua kolom `.duo`.
 - `data/statmat.js`: 9 bab (8 Sub-CPMK + peta materi terpadu); latihan tiap bab di `data/latihan.js` (kunci `statmat-1` sampai `statmat-9`); istilah baru berawalan `sm_` di `data/glosarium.js`.
+
+## Fitur v2.7
+- **Kartu istilah di HP**: ketuk kata bertitik-titik untuk membuka kartu, tombol × atau ketuk di luar kartu untuk menutup. Di komputer tetap lewat hover. Istilah juga bisa dibuka dengan keyboard (Tab ke istilah, lalu Enter; Esc menutup).
+- **Pencarian**: tombol kaca pembesar di kanan atas, atau tekan `Ctrl K` (`⌘ K` di Mac) atau `/`. Mencari judul bab, isi bab, latihan soal, dan glosarium; beberapa kata dicari bersamaan (semua kata harus ada). Indeks dibuat otomatis dari `data/*.js`, jadi bab atau istilah baru langsung ikut ditelusuri.
+- **Tema**: tombol di kanan atas bergantian antara otomatis (mengikuti perangkat), terang, dan gelap. Pilihan disimpan di browser.
+- **Navigasi bab**: di akhir tiap bab ada tombol Bab sebelumnya/berikutnya. Bab yang punya tiga judul bagian atau lebih mendapat kotak "Di bab ini" untuk lompat ke bagian tertentu.
+- **Progres**: tombol "Tandai selesai" di akhir bab. Daftar bab menampilkan tanda ✓ dan bar progres, kartu matkul menampilkan jumlah bab selesai. Disimpan di browser (kunci `doneChapters`), jadi tidak ikut pindah antar perangkat.
