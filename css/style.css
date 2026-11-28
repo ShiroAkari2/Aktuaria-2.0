@@ -86,7 +86,7 @@ a.crs:hover{text-decoration:underline}
 .fl-f{border:2px solid var(--accent);border-radius:8px;padding:6px 10px;background:var(--card);overflow-x:auto}
 .red{color:var(--red);font-weight:700}
 .nl{margin:14px 0;border:1px solid var(--line);border-radius:8px;padding:10px 10px 8px;background:var(--card)}
-.nl svg{width:100%;height:auto;display:block}
+.nl>svg{width:100%;height:auto;display:block}
 .nl-ax{stroke:var(--ink);stroke-width:2}
 .nl-neg{stroke:var(--neg);stroke-width:9;stroke-linecap:round}
 .nl-pos{stroke:var(--pos);stroke-width:9;stroke-linecap:round}
@@ -186,7 +186,7 @@ main tr:nth-child(even) td{background:var(--chip)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--grn:#3fb950;--yel:#e3b04b}}
 :root[data-theme="dark"]{--grn:#3fb950;--yel:#e3b04b}
 .fig{margin:16px 0;border:1px solid var(--line);border-radius:8px;padding:10px 10px 6px;background:var(--card)}
-.fig svg{width:100%;height:auto;display:block}
+.fig>svg{width:100%;height:auto;display:block}
 .fig figcaption{font:14px/1.55 Inter,system-ui,sans-serif;color:var(--muted);text-align:center;margin-top:4px;overflow-x:auto}
 .pl-ax{stroke:var(--ink);stroke-width:1.6;fill:none}
 .pl-grid{stroke:var(--line);stroke-width:1}
